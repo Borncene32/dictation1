@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Dictation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>YouTube Dictation Practice</h1>
+
+<div class="stats">
+    <div>⏱ Time: <span id="studyTime">00:00</span></div>
+    <div>📊 Average: <span id="avgScore">0%</span></div>
+</div>
+
+<button id="themeBtn">🌙 Dark Mode</button>
+
+<div class="video-url-panel">
+    <label for="youtubeUrl">YouTube video URL</label>
+    <div class="url-row">
+        <input
+            id="youtubeUrl"
+            type="url"
+            placeholder="https://www.youtube.com/watch?v=..."
+        >
+        <button id="loadVideoBtn">Load Video</button>
+    </div>
+    <div id="videoUrlError" aria-live="polite"></div>
+</div>
+
+<div id="player"></div>
+
+<div class="panel">
+    <div>
+        <strong>Sentence:</strong>
+        <span id="sentenceNumber">1</span>
+        /
+        <span id="total">0</span>
+    </div>
+
+    <button id="playBtn">▶ Play Sentence</button>
+
+    <textarea
+        id="answer"
+        placeholder="Type what you hear..."
+    ></textarea>
+
+    <div class="buttons">
+        <button id="nextBtn">Next (Tab)</button>
+        <button id="checkBtn">Check (Enter)</button>
+        <button id="showBtn">Show Answer</button>
+        <button id="prevBtn">Previous (Shift+Tab)</button>
+    </div>
+
+    <div id="result"></div>
+
+    <div id="correctText"></div>
+</div>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
